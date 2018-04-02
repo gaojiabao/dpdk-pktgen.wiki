@@ -6,12 +6,15 @@ range  pcap mode [0, 1]               - 0:关闭修改数据包 1:开启修改�
 
 修改MAC地址:
 range 0 src mac mode [0,1,2,3]        - 0:不修改 1:指定MAC 2:递增MAC 3:随机MAC
+
 range 0 dst mac mode [0,1,2,3]
 
 修改IP地址：
 range 0 src ip mode [0,1,2,3]         - 0:不修改 1:指定IP 2:递增IP 3:随机IP
+
 range 0 dst ip mode [0,1,2,3]
 
 修改端口号:
 range 0 src port mode [0,1,2,3]       - 0:不修改 1:指定Port 2:递增Port 3:随机Port
+
 range 0 dst port mode [0,1,2,3]
